@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BlackArrow — Automation, hardware and software engineering</title>
+<meta name="description" content="BlackArrow designs and builds custom automation systems, from mechanical parts and embedded electronics to computer vision and control software.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="mark.svg" alt="">BlackArrow</a>
+<nav id="nav"><a href="#services">Services</a><a href="#clients">Clients</a><a href="#work">Our work</a><a href="#team">Team</a></nav>
+<a class="btn dark" href="#contact">Get in touch <span>↗</span></a>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><i></i><i></i></button>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap intro">
+<div class="eyebrow">Automation engineering</div>
+<h1>Automation,<br>end to end<b>.</b></h1>
+<p>We design and manufacture custom hardware and build the software that brings it to life.</p>
+<div class="actions"><a class="btn orange" href="#contact">Start a project <span>↗</span></a><a class="more" href="#work">Explore our work <span>↓</span></a></div>
+</div>
+</section>
+<section class="wrap block" id="services">
+<div class="eyebrow">Our services</div><h2>What we do<b>.</b></h2>
+<div class="grid">
+<article><svg viewBox="0 0 40 40"><path d="m13 10-10 10 10 10m14-20 10 10-10 10M24 4l-8 32"/></svg><h3>Software development</h3><p>Control panels, live data dashboards and remote monitoring tools for operators and engineers.</p></article>
+<article><svg viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="3"/><path d="M15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5m24-12h5m-5 6h5m-5 6h5"/></svg><h3>Embedded systems</h3><p>Custom electronics, sensor integration and firmware that keeps devices running through network outages.</p></article>
+<article><svg viewBox="0 0 40 40"><path d="m20 2 16 9v18l-16 9-16-9V11zM4 11l16 9 16-9M20 20v18M12 6.5l16 9V23"/></svg><h3>Design &amp; manufacturing</h3><p>Mechanical design, fabrication and assembly of custom parts, enclosures and working prototypes.</p></article>
+<article><svg viewBox="0 0 40 40"><path d="M4 13V5h9m14 0h9v8m0 14v8h-9m-14 0H4v-8M5 20q15-20 30 0-15 20-30 0Z"/><circle cx="20" cy="20" r="4"/></svg><h3>Robotics &amp; vision</h3><p>Programmable motion, camera systems and real-time object detection for robots and automated equipment.</p></article>
+</div>
+</section>
+<section class="wrap block" id="clients">
+<div class="eyebrow">Client projects</div>
+<h2>Our clients<b>.</b></h2>
+<div class="clients">
+<article>
+<h3>Byson Green</h3>
+<p>We designed the products, manufactured the printed circuit boards (PCBs) and built the software and cloud platform.</p>
+</article>
+<article>
+<h3>GREENGENIUS ENVIRO SOLUTIONS</h3>
+<p>We took the products from design through PCB manufacturing and delivered the software and complete cloud platform.</p>
+</article>
+</div>
+</section>
+<section id="work"><div class="wrap block">
+<div class="eyebrow">Team experience</div><h2>Selected work<b>.</b></h2>
+<details open><summary><small>01</small>Six-axis robotic arm</summary><p>Six independently controlled axes let the robotic arm repeat programmed movements.</p></details>
+<details><summary><small>02</small>High-speed machine vision</summary><p>The vision system synchronizes multiple cameras at 120 frames per second with less than 10 milliseconds of latency.</p></details>
+<details><summary><small>03</small>Remote water-level recorder</summary><p>The recorder’s firmware compensates for pressure changes, logs readings offline and supports remote updates.</p></details>
+<details><summary><small>04</small>Underwater robotics</summary><p>Our team designed and fabricated the frame and hull of an eight-thruster underwater robot. Other marine robotics work includes a control station that combines live video, vehicle data and mission planning.</p></details>
+</div></section>
+<section class="wrap block" id="team">
+<div class="eyebrow">Core team</div><h2>Meet the engineers<b>.</b></h2>
+<div class="people">
+<article><h3>Yusuf Hasan</h3><strong>Software &amp; Robotics</strong><a href="https://www.linkedin.com/in/yusufhasan16/">LinkedIn ↗</a></article>
+<article><h3>Tabish Ahmad</h3><strong>Embedded &amp; Firmware</strong><a href="https://www.linkedin.com/in/tabish-ahmad-0b4ab6230/">LinkedIn ↗</a></article>
+<article><h3>Kandarp Gupta</h3><strong>Robotics &amp; Embedded Systems</strong><a href="https://linkedin.com/in/kandarp-gupta-2a1131316/">LinkedIn ↗</a></article>
+</div></section>
+<section id="contact"><div class="wrap block">
+<div class="eyebrow">Get in touch</div><h2>What would you like to automate<b>?</b></h2>
+<p>Tell us how the process works today and what you want to change.</p>
+<div class="people">
+<div><a href="mailto:yusufhasan1209@gmail.com?subject=BlackArrow%20project%20enquiry">yusufhasan1209@gmail.com ↗</a><a href="tel:+918445150037">+91 84451 50037</a></div>
+<div><a href="mailto:kandarpgupta1953@gmail.com?subject=BlackArrow%20project%20enquiry">kandarpgupta1953@gmail.com ↗</a><a href="tel:+918279405822">+91 82794 05822</a></div>
+</div></div></section>
+</main>
+<footer class="wrap bar"><a class="brand" href="#top"><img src="mark.svg" alt="">BlackArrow</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav');
+function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open))}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+</script>
+</body></html>
+
